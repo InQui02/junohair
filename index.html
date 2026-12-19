@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>D-2 실적 기록</title>
+<meta name="theme-color" content="#1f6f5c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="D-2 기록">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top"><h1 id="title">D-2 실적 기록</h1><span id="sub"></span></header>
+<main id="view"></main>
+<nav id="tabs">
+  <button data-tab="input"><i>✎</i>오늘 입력</button>
+  <button data-tab="month"><i>▤</i>월 요약</button>
+  <button data-tab="settings"><i>⚙</i>설정</button>
+</nav>
+<div id="toast" role="status"></div>
+<script src="exceljs.min.js"></script>
+<script src="template.js"></script>
+<script src="calc.js"></script>
+<script src="export.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
