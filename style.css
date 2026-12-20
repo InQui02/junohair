@@ -65,3 +65,15 @@ details>.in{background:var(--card);padding:0 14px 14px;border-bottom-left-radius
 #toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);background:#1d2421;color:#fff;padding:10px 16px;border-radius:99px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:20;max-width:90%;text-align:center}
 #toast.show{opacity:.95;transform:translateX(-50%)}
 .sticky{position:sticky;bottom:calc(66px + env(safe-area-inset-bottom));z-index:4}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:9px 14px;font:inherit;font-size:14px;color:var(--ink)}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+pre.pv{white-space:pre-wrap;word-break:break-word;background:#fbfaf7;border:1px solid var(--line);border-radius:10px;padding:12px;font:14px/1.55 ui-monospace,Menlo,"Apple SD Gothic Neo",monospace;margin:0 0 8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#modal{position:fixed;inset:0;z-index:30;background:rgba(20,28,25,.5);display:flex;align-items:flex-end;justify-content:center}
+#modal .sheet{background:#fff;width:100%;max-width:640px;border-radius:18px 18px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto}
+#modal h3{margin:0 0 6px;font-size:19px}
+.g7{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:8px}
+.g7 small{display:block;text-align:center;color:var(--mute);font-size:12px}
+.g7 input{font-size:16px;padding:9px 6px;text-align:center}

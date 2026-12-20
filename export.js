@@ -116,7 +116,11 @@
       // 주 목표
       const wg = (mrec.wg && mrec.wg[k]) || {};
       WG_FIELDS.forEach((f) => f.cols.forEach((c, i) => {
-        const v = numOrNull(wg[f.o] && wg[f.o][i]);
+        let v = numOrNull(wg[f.o] && wg[f.o][i]);
+        if (v == null && i === 0) {                       // 직접 안 넣었으면 월 설정의 주 목표 사용
+          const gk = (GR.find((x) => x.o === f.o) || {}).k;
+          v = f.o === 2 ? numOrNull(goals.wkSales) : gk ? numOrNull(goals['wk_' + gk]) : null;
+        }
         if (v != null) set(`${c}${b + f.o}`, v);
       }));
     }
