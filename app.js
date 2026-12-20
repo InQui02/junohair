@@ -50,9 +50,9 @@
     return `
       <div class="datebar">
         <button data-act="prev" aria-label="전날">‹</button>
-        <div class="d" data-act="pick"><b>${dlabel(S.date)}</b>
+        <div class="d"><b>${dlabel(S.date)} <em>▾</em></b>
           <span>${isToday ? '오늘 · ' : ''}<span class="pill ${has ? '' : 'off'}" id="state">${has ? '기록됨' : '미입력'}</span></span>
-          <input type="date" id="datepick" value="${S.date}"></div>
+          <input type="date" id="datepick" value="${S.date}" aria-label="날짜 선택 (달력)"></div>
         <button data-act="next" aria-label="다음날">›</button>
       </div>
       <div class="card"><h2>오늘 합계 <span style="font-weight:400">자동 계산</span></h2>
@@ -232,7 +232,6 @@
     const act = a.dataset.act;
     if (act === 'prev') { S.date = addDays(S.date, -1); render(); }
     else if (act === 'next') { S.date = addDays(S.date, 1); render(); }
-    else if (act === 'pick') { const dp = $('#datepick'); if (dp.showPicker) { try { dp.showPicker(); } catch (er) { dp.click(); } } else dp.click(); }
     else if (act === 'save') {
       const rec = data.days[S.date] || (data.days[S.date] = newRec()); rec.saved = true; persist(); refreshDaySummary();
       toast(`${dlabel(S.date)} 저장했어요`);

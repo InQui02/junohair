@@ -13,10 +13,12 @@ nav button.on{color:var(--acc);font-weight:700}
 .card h2{font-size:14px;margin:0 0 10px;color:var(--mute);font-weight:600;display:flex;justify-content:space-between;align-items:center}
 .datebar{display:flex;gap:8px;align-items:center;margin-bottom:12px}
 .datebar button{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:18px}
-.datebar .d{flex:1;text-align:center}
+.datebar .d{flex:1;text-align:center;position:relative;border-radius:12px;padding:2px 0}
+.datebar .d em{font-style:normal;font-size:14px;color:var(--acc)}
 .datebar .d b{display:block;font-size:20px}
 .datebar .d span{font-size:13px;color:var(--mute)}
-.datebar input[type=date]{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+.datebar input[type=date]{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px;cursor:pointer}
+.datebar input[type=date]::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
 .pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--acc2);color:var(--acc);font-weight:600}
 .pill.off{background:#eee;color:var(--mute)}
 .pill.warn{background:#fbebe6;color:var(--warn)}
